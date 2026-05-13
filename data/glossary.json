@@ -1,0 +1,70 @@
+{
+  "categories": [
+    {
+      "id": "cefr",
+      "name": "CEFR & уровни",
+      "terms": [
+        {
+          "term": "B1 (Intermediate)",
+          "termEn": "B1 — Intermediate",
+          "definition": "Уровень самостоятельного владения. Понимаешь основные идеи на знакомые темы (работа, учёба, отдых). Можешь объяснить мнения с reasons, рассказать историю в past tenses, написать письмо/article ~150 слов. ~2500-3500 productive words. Соответствует Cambridge B1 Preliminary, IELTS 4.0-5.0, TOEFL iBT 42-71.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Backshift",
+          "termEn": "Backshift in reported speech",
+          "definition": "Сдвиг времён назад при переводе прямой речи в косвенную: present → past, past → past perfect, will → would, can → could, must → had to. \"I am tired\" → He said he was tired.",
+          "relatedLessons": []
+        }
+      ]
+    },
+    {
+      "id": "phonetics",
+      "name": "Фонетика",
+      "terms": [
+        {
+          "term": "Connected speech",
+          "termEn": "Connected speech",
+          "definition": "Особенности произношения речи в потоке: linking (an_apple), assimilation (did you → /dɪdʒə/), elision (next day → /neksdeɪ/), reduction безударных слогов до schwa.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Weak form",
+          "termEn": "Weak form",
+          "definition": "Безударная форма function words. 'and' /ænd/ → /ən/ или /n/, 'to' /tuː/ → /tə/, 'for' /fɔːr/ → /fər/. Без weak forms речь звучит как iambic pentameter, не как живой английский.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Sentence stress",
+          "termEn": "Sentence stress",
+          "definition": "Распределение ударений в предложении. Content words (nouns, verbs, adjectives, adverbs) — ударные. Function words (articles, prepositions, auxiliaries, pronouns) — безударные. Английский — stress-timed язык.",
+          "relatedLessons": []
+        }
+      ]
+    },
+    {
+      "id": "discourse",
+      "name": "Discourse",
+      "terms": [
+        {
+          "term": "Discourse marker",
+          "termEn": "Discourse marker",
+          "definition": "Слова и выражения, организующие речь: well, you know, I mean, like, anyway, so, by the way. Не несут семантического веса, но важны для естественности.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Hedge",
+          "termEn": "Hedging language",
+          "definition": "Смягчающие выражения: kind of, sort of, just, a bit, I guess, maybe, I'd say. Делают высказывание менее категоричным и более вежливым.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Register",
+          "termEn": "Register",
+          "definition": "Стилистический регистр: formal / neutral / informal / slang. Зависит от audience + purpose + medium. 'I would like to' (formal) vs 'I wanna' (informal).",
+          "relatedLessons": []
+        }
+      ]
+    }
+  ]
+}

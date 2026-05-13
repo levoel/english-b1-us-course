@@ -1,0 +1,111 @@
+{
+  "title": "Troubleshooting English (US) — B1",
+  "description": "Типичные ошибки на B1: PP vs Past Simple, артикли в продвинутых контекстах, false friends продвинутого уровня, calques в conditional 2, ошибки в connected speech и register switching.",
+  "filters": {
+    "primary": {
+      "label": "Грань языка",
+      "field": "domain",
+      "options": [
+        { "id": "grammar", "label": "Grammar", "icon": "book", "color": "blue" },
+        { "id": "vocabulary", "label": "Vocabulary", "icon": "tag", "color": "green" },
+        { "id": "pronunciation", "label": "Pronunciation", "icon": "wave", "color": "purple" },
+        { "id": "register", "label": "Register & discourse", "icon": "compass", "color": "rose" }
+      ]
+    },
+    "secondary": {
+      "label": "Тип ошибки",
+      "field": "category",
+      "options": [
+        { "id": "tense", "label": "Время", "icon": "tag", "color": "cyan" },
+        { "id": "calque", "label": "Калька", "icon": "tag", "color": "orange" },
+        { "id": "preposition", "label": "Предлог", "icon": "tag", "color": "teal" },
+        { "id": "false-friend", "label": "False friend", "icon": "tag", "color": "indigo" },
+        { "id": "register", "label": "Регистр", "icon": "tag", "color": "gray" },
+        { "id": "connected-speech", "label": "Связная речь", "icon": "wave", "color": "purple" }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "errorMessage": "I have been there yesterday",
+      "domain": "grammar",
+      "category": "tense",
+      "symptoms": [
+        "Использование Present Perfect с конкретным временем в прошлом (yesterday, last week, in 2020)"
+      ],
+      "cause": "Present Perfect используется для unfinished time или indefinite past. Конкретный момент в прошлом (yesterday, last X) — обязательно Past Simple. PP описывает связь с настоящим, Past Simple — оторванное от настоящего событие.",
+      "solution": [
+        "С yesterday/last week/in 2020/at 5 PM — всегда Past Simple: 'I was there yesterday', 'I went to Paris in 2020'.",
+        "С never/ever/just/already/yet/this week/since/for — Present Perfect: 'I have never been there', 'I have lived here for 5 years'.",
+        "В AmE с already/just/yet допустим Past Simple: 'Did you eat already?' — это нормально на B1+."
+      ],
+      "relatedLessons": []
+    },
+    {
+      "errorMessage": "If I will know, I will tell you",
+      "domain": "grammar",
+      "category": "calque",
+      "symptoms": [
+        "Будущее время после if в conditional 1",
+        "Калька с русского 'Если буду знать, скажу'"
+      ],
+      "cause": "В русском оба сказуемых в будущем времени. В английском после if (когда условие реальное) используется present simple, а в main clause — will/be going to.",
+      "solution": [
+        "Conditional 1: If + present simple, will + V. 'If I know, I'll tell you.'",
+        "Conditional 2: If + past simple, would + V. 'If I knew, I would tell you.'",
+        "Никогда не пишите 'If I will...' / 'If I would...' в standard English.",
+        "Исключение: если if означает 'whether', то можно: 'I don't know if he will come' (= 'whether he will come')."
+      ],
+      "relatedLessons": []
+    },
+    {
+      "errorMessage": "He said he is tired",
+      "domain": "grammar",
+      "category": "tense",
+      "symptoms": [
+        "Без backshift в reported speech"
+      ],
+      "cause": "Когда reporting verb (said) в past, основной глагол в reported clause обычно сдвигается на одно время назад: is → was, will → would, can → could.",
+      "solution": [
+        "He said he was tired.",
+        "He said he would come.",
+        "He said he had already eaten (PP → past perfect).",
+        "Без backshift — если факт всё ещё актуален или reporting verb в present: 'He says he is tired' (он сейчас уставший)."
+      ],
+      "relatedLessons": []
+    },
+    {
+      "errorMessage": "magazine vs магазин",
+      "domain": "vocabulary",
+      "category": "false-friend",
+      "symptoms": [
+        "Студент говорит 'I went to the magazine' имея в виду 'я пошёл в магазин'"
+      ],
+      "cause": "False friend. magazine = журнал. Магазин = store (US) / shop (UK).",
+      "solution": [
+        "Магазин — store (AmE) или shop (BrE). 'I went to the store.'",
+        "Журнал (печатное издание) — magazine. 'I read a magazine.'",
+        "Аналогичные ловушки: actual ≠ актуальный (это relevant), accurate ≠ аккуратный (это neat/tidy), prospect ≠ проспект (это avenue), sympathy ≠ симпатия (это liking)."
+      ],
+      "relatedLessons": []
+    },
+    {
+      "errorMessage": "Speaking too 'flat' — no sentence stress",
+      "domain": "pronunciation",
+      "category": "connected-speech",
+      "symptoms": [
+        "Студент произносит каждое слово с одинаковой силой",
+        "Носители говорят 'You sound monotone'",
+        "Сложно понимать спикеров на listening — пропускаешь function words"
+      ],
+      "cause": "Русский — syllable-timed язык, в котором каждый слог звучит примерно одинаково долго. Английский — stress-timed: ударные слоги длиннее, между ними редуцируется. Без этой разницы речь звучит 'flat' и непонятна.",
+      "solution": [
+        "Тренируйте sentence stress: подчёркивайте content words (nouns, main verbs, adjectives, adverbs, wh-questions). Function words (a/the/of/and/but/to) — безударные.",
+        "Пример: 'I WANT to GO to the STORE' — три ударных слога, между ними schwa.",
+        "Слушайте носителей и считайте ударения: ровно 3-5 stresses в типичном предложении B1, не больше.",
+        "Учите weak forms: 'and' → /ən/, 'to' → /tə/, 'for' → /fər/."
+      ],
+      "relatedLessons": []
+    }
+  ]
+}

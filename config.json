@@ -1,0 +1,50 @@
+{
+  "id": "english-b1-us",
+  "title": "English (US) — B1 Intermediate",
+  "description": "Ультимативный курс американского английского уровня B1: все perfect/passive/reported speech, расширенная лексика, connected speech, discourse markers и системный модуль ошибок русскоговорящих.",
+  "author": "Lev Neganov",
+  "difficulty": "intermediate",
+  "language": "en",
+  "version": "0.1.0",
+  "modules": [
+    { "id": "00-course-intro", "title": "Course intro" },
+    { "id": "01-grammar", "title": "Grammar" },
+    { "id": "02-vocabulary-themes", "title": "Vocabulary themes" },
+    { "id": "03-phrasal-verbs", "title": "Phrasal verbs" },
+    { "id": "04-collocations-idioms", "title": "Collocations & idioms" },
+    { "id": "05-pronunciation-us", "title": "US pronunciation" },
+    { "id": "06-functional-language", "title": "Functional language" },
+    { "id": "07-reading", "title": "Reading" },
+    { "id": "08-writing", "title": "Writing" },
+    { "id": "09-listening-speaking", "title": "Listening & speaking" },
+    { "id": "10-us-culture-register-slang", "title": "US culture, register & slang" },
+    { "id": "11-russian-speaker-traps", "title": "Russian-speaker traps" },
+    { "id": "12-discourse-real-speech", "title": "Discourse markers & real speech" }
+  ],
+  "modulesRu": [
+    { "id": "00-course-intro", "title": "Введение в курс" },
+    { "id": "01-grammar", "title": "Грамматика" },
+    { "id": "02-vocabulary-themes", "title": "Лексические темы" },
+    { "id": "03-phrasal-verbs", "title": "Фразовые глаголы" },
+    { "id": "04-collocations-idioms", "title": "Коллокации и идиомы" },
+    { "id": "05-pronunciation-us", "title": "Произношение AmE" },
+    { "id": "06-functional-language", "title": "Функциональный язык" },
+    { "id": "07-reading", "title": "Чтение" },
+    { "id": "08-writing", "title": "Письмо" },
+    { "id": "09-listening-speaking", "title": "Аудирование и говорение" },
+    { "id": "10-us-culture-register-slang", "title": "Культура США, регистр и сленг" },
+    { "id": "11-russian-speaker-traps", "title": "Ловушки русскоговорящих" },
+    { "id": "12-discourse-real-speech", "title": "Дискурсивные маркеры и живая речь" }
+  ],
+  "tags": ["english", "american-english", "b1", "intermediate", "cefr", "grammar", "vocabulary", "pronunciation", "discourse"],
+  "prerequisites": {
+    "courses": [
+      {"slug": "english-a2-us", "level": "recommended"}
+    ],
+    "external": ["A2 уровень: уверенное владение базовыми временами и ~1500 слов"]
+  },
+  "estimatedHours": 90,
+  "pricing": {
+    "type": "free"
+  }
+}
